@@ -1,0 +1,161 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    position: relative;
+    height: 120vh;
+}
+
+.video1 {
+    position: absolute;
+    width: 1920px;
+    z-index: -1;
+    top: 0;
+    right: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 27px;
+    padding-top: 31px;
+
+}
+
+.box1 {
+    line-height: 1.5;
+    padding-top: 737px;
+    margin-left: 210px;
+    width: 520px;
+    height: 182px;
+
+}
+
+.box2 {
+    line-height: 1.5;
+    padding-top: 937px;
+    margin-left: 210px;
+    width: 520px;
+    height: 182px;
+
+}
+
+.box3 {
+    line-height: 1.5;
+    padding-top: 1155px;
+    margin-left: 210px;
+    width: 520px;
+    height: 182px;
+
+}
+
+.box4 {
+    line-height: 1.5;
+    padding-top: 1100px;
+    margin-left: 210px;
+    width: 520px;
+    height: 182px;
+
+}
+
+.box1 div {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px;
+    height: 50px;
+    border: 2px solid #fff;
+}
+
+.box2 div {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px;
+    height: 50px;
+    border: 2px solid #fff;
+}
+
+.box3 div {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px;
+    height: 50px;
+    border: 2px solid #fff;
+}
+
+.box4 div {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 130px;
+    height: 50px;
+    border: 2px solid #fff;
+}
+
+
+.s1 {
+    position: relative;
+}
+
+
+.s2 {
+    position: relative;
+}
+
+.s3 {
+    position: relative;
+    transform: translateY(-230px);
+}
+
+.s4 {
+    position: relative;
+    transform: translateY(-305px);
+    z-index: -1;
+}
+
+.s5 {
+    position: relative;
+    transform: translateY(-151px);
+    z-index: -1;
+}
+
+.video2 {
+    position: absolute;
+    width: 1920px;
+    z-index: -1;
+    top: 195px;
+    right: 0;
+}
+
+
+.video3 {
+    position: absolute;
+    width: 1920px;
+    z-index: -1;
+    top: 338px;
+    right: 0;
+}
+
+footer {
+    transform: translateY(10px);
+    height: 110px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 44px;
+}
